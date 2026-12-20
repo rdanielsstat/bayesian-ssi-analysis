@@ -5,6 +5,7 @@
 _build/
 
 # other years of data
+data/cdph_ssi_adult_odp_2025.csv
 data/ca_ssi_adult_odp_2023.csv
 data/ca_ssi_adult_odp_2022.csv
 data/cdph_ssi_adult_odp_2021.csv
